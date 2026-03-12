@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+select {
+  border: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+.header-logo {
+  display: flex;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: rgba(34, 39, 41, 0.8);
+}
+.header-nav {
+  font-size: 20px;
+  color: rgba(34, 39, 41, 0.8);
+  display: flex;
+  gap: 35px;
+}
+select {
+  font-size: 20px;
+  color: rgba(23, 34, 37, 0.8);
+}
+.icons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 50px;
+}
+
+/*! maim */
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+  gap: 30px;
+}
+
+.main-text h1 {
+  font-size: 58px;
+  line-height: 1.5;
+}
+.main-text h1 span {
+  color: rgba(238, 66, 72, 1);
+}
+.main-text p {
+  font-size: 25px;
+  line-height: 1.5;
+  font-weight: 100;
+  color: rgba(48, 68, 78, 1);
+}
+.main-text button {
+  width: 161px;
+  height: 53px;
+  margin-top: 25px;
+  background-color: rgba(238, 66, 72, 1);
+  border: none;
+  font-size: 20px;
+  color: white;
+  -webkit-box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  -moz-box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  border-radius: 10px;
+}
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-7px);
+}
+.main-img img {
+  width: 575px;
+}
+
+/*! DSI */
+
+#DSI {
+  background-color: rgba(246, 246, 246, 1);
+  height: 750px;
+}
+
+.main-dsi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 200px;
+  gap: 80px;
+}
+.dsi-text {
+  margin-top: 100px;
+}
+.dsi-text h2 {
+  font-size: 45px;
+  line-height: 1.5;
+  font-weight: 100;
+  color: rgba(31, 46, 53, 1);
+  margin-bottom: 30px;
+}
+.dsi-text h2 span {
+  color: rgba(238, 66, 72, 1);
+}
+.dsi-img img {
+  width: 500px;
+  height: 600px;
+}
+.dsi-text p {
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 100;
+  color: rgba(48, 68, 78, 1);
+}
+.dsi-text1 {
+  margin-bottom: 30px;
+}
+
+/*! main-ps */
+
+#Product-Service {
+  height: 750px;
+}
+.main-ps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px;
+  gap: 90px;
+}
+.ps-tema h1 {
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+  font-size: 42px;
+  font-weight: 100;
+  color: rgba(31, 46, 53, 1);
+}
+.o-text h3 {
+  margin-top: 15px;
+  color: rgba(238, 66, 72, 1);
+  font-size: 33px;
+  font-weight: 200;
+}
+.o-text p {
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: 100;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: rgba(48, 68, 78, 1);
+}
+.o-text button {
+  width: 135px;
+  height: 50px;
+  background-color: rgba(238, 66, 72, 1);
+  border: none;
+  color: white;
+  font-size: 20px;
+  -webkit-box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  -moz-box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  box-shadow: 5px 7px 17px 0px rgba(15, 29, 39, 0.2);
+  border-radius: 10px;
+}
+.o-img img {
+  width: 120px;
+  height: 120px;
+}
+.o-technology {
+  width: 1450px;
+}
+.o-product {
+  width: 1215px;
+  height: 420px;
+}
+
+/*! end */
+.end {
+  display: flex;
+  align-items: center;
+  width: 68px;
+  height: 55px;
+  gap: 3px;
+}
+.end img {
+  width: 85px;
+}
+.logo2 {
+  font-size: 17px;
+  font-weight: 100;
+  color: rgba(25, 26, 26, 0.8);
+}
+.contact {
+  display: flex;
+  gap: 70px;
+}
+.end2 h5 {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 300;
+  margin-bottom: 15px;
+  color: rgb(22, 23, 23);
+}
+.end2 p {
+  font-size: 20px;
+  font-weight: 100;
+  line-height: 1.5;
+  color: rgba(25, 26, 26, 0.8);
+}
+.contact2 h5 {
+  font-size: 28px;
+  font-weight: 400;
+  color: rgb(15, 15, 15);
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+.contact2 p {
+  line-height: 1.5;
+  font-size: 20px;
+  font-weight: 100;
+  color: rgba(25, 26, 26, 0.8);
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  background-color: rgba(238, 66, 72, 1);
+  height: 80px;
+  font-size: 20px;
+  color: white;
+}
+footer h3 {
+  font-weight: 100;
+}
